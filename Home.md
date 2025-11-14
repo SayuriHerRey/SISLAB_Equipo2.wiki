@@ -11,15 +11,4 @@ Busca optimizar el uso de recursos, disminuir conflictos administrativos y mejor
 - **Administradores**: controlar accesos, generar reportes y supervisar toda la operación.
 
 ## Estado del proyecto
-🔧 En desarrollo (versión beta)
-
-## Enlaces rápidos
-- [Introducción](Introducción)
-- [Instalación](Instalación)
-- [Uso](Uso)
-- [Arquitectura](Arquitectura)
-- [API](API)
-- [Contribución](Contribución)
-- [Pruebas](Pruebas)
-- [Changelog](Changelog)
-- [Licencia](Licencia)
+En desarrollo (versión beta)
