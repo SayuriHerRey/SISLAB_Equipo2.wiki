@@ -1,14 +1,25 @@
-# Nombre del proyecto: Sistema de Horarios de Laboratorio(SISLAB)
+# Sistema de Horarios de Laboratorio (SISLAB)
 
-## Descripción breve: 
-SISLAB es un sistema diseñado para automatizar la gestión de horarios y el control de uso de los laboratorios de cómputo en la universidad. Permite asignar espacios de manera organizada, visualizar la disponibilidad en tiempo real, llevar un registro de asistencias y generar reportes de forma eficiente. Con ello, se optimiza el uso de los recursos y se reducen los problemas administrativos derivados de la gestión manual.
-**Dirigido a:**
-* **Docentes**: para reservar y gestionar horarios de práctica.
-* **Alumnos**: para consultar la disponibilidad y hacer uso ordenado de los laboratorios.
-* **Administradores**: para supervisar, controlar el acceso y generar reportes que faciliten la toma de decisiones.
+## Descripción breve
+SISLAB es un sistema diseñado para automatizar la gestión de horarios y el control del uso de los laboratorios de cómputo en la universidad.  
+Permite asignar espacios de manera organizada, visualizar disponibilidad en tiempo real, gestionar asistencias y generar reportes.  
+Busca optimizar el uso de recursos, disminuir conflictos administrativos y mejorar la experiencia de docentes y alumnos.
 
-## Estado del proyecto:
-Desarrollo, en pruebas, estable, etc.
+### Dirigido a
+- **Docentes**: reservar y administrar horarios de práctica.  
+- **Alumnos**: consultar disponibilidad y utilizar los laboratorios de forma ordenada.  
+- **Administradores**: controlar accesos, generar reportes y supervisar toda la operación.
 
-## Enlaces rápidos:
-Documentación, issues, contribución.
+## Estado del proyecto
+🔧 En desarrollo (versión beta)
+
+## Enlaces rápidos
+- [Introducción](Introducción)
+- [Instalación](Instalación)
+- [Uso](Uso)
+- [Arquitectura](Arquitectura)
+- [API](API)
+- [Contribución](Contribución)
+- [Pruebas](Pruebas)
+- [Changelog](Changelog)
+- [Licencia](Licencia)
