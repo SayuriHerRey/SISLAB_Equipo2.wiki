@@ -19,6 +19,5 @@ El objetivo de SISLAB es centralizar y automatizar la gestión de laboratorios d
 ## Tecnologías usadas
 - **Frontend:** React (SPA)
 - **Backend:** Node.js con Express
-- **Base de datos:** MySQL
-- **Autenticación:** JWT
-- **Otros:** Axios, Sequelize, TailwindCSS
+- **Base de datos:** Postgree
+- **Otros:** Axios, Cors, TailwindCSS
