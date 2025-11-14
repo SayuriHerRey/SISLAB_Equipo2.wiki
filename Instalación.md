@@ -1,5 +1,13 @@
-Requisitos previos: Software necesario, versiones, dependencias.
+# Instalación
 
-Guía paso a paso: Cómo instalar y configurar el proyecto.
+## Requisitos previos
+- Node.js v18+
+- MySQL 8+
+- NPM o Yarn
+- Git
 
-Ejecución inicial: Cómo correr la aplicación por primera vez.
+## 1. Clonar el repositorio
+```bash
+git clone https://github.com/usuario/sislab.git
+cd sislab
+
