@@ -14,10 +14,10 @@ Busca optimizar el uso de recursos, disminuir conflictos administrativos y mejor
 En desarrollo (proyecto académico)
 
 ## Enlaces rápidos
-* [[Introducción]]
+* [[Introduccion]]
 * [[Instalación]]
 * [[Uso]]
-* [[Arquitectura]]
+* [[Arquitectura Diseño]]
 * [[API]]
 * [[Contribución]]
 * [[Pruebas]]
