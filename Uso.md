@@ -1,3 +1,14 @@
+## Pantallas principales
+* **Login**: acceso según rol (admin, docente, alumno).
+* ** Dashboard Admin**: CRUD de usuarios, horarios, laboratorios y reportes generales.
+* **Dashboard Docente**: historial del grupo, asistencias, reportes PDF.
+* **Dashboard Alumno**: código QR, horarios personales, historial.
+
+## Registro de asistencias
+* Alumno presenta su QR.
+* Sistema verifica validez y horario.
+* Registra asistencia en tiempo real.
+
 ### Roles disponibles
 ## 👤 Administrador
 * Gestiona usuarios
