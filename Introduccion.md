@@ -14,7 +14,7 @@ SISLAB tiene como objetivo automatizar la gestión de horarios, asistencias y us
 * Control físico de acceso
 * Gestión de inventario de laboratorio
 
-**Tecnologías utilizadas**
+## Tecnologías utilizadas
 * **Backend**: Node.js, Express, JWT, bcrypt.js
 * **Frontend**: React, React Router, qrcode.react
 * **Base de datos**: PostgreSQL
