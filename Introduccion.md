@@ -1,7 +1,7 @@
-**Objetivo del proyecto**
+## Objetivo del proyecto 
 SISLAB tiene como objetivo automatizar la gestión de horarios, asistencias y uso de los laboratorios de cómputo de la universidad, reduciendo errores administrativos y optimizando los recursos disponibles.
 
-**Alcance**
+## Alcance
 **El sistema incluye:**
 * Gestión de usuarios (administrador, docente, alumno)
 * Asignación y consulta de horarios
