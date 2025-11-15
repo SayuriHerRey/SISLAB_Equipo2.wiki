@@ -1,6 +1,6 @@
 ## Pantallas principales
 * **Login**: acceso según rol (admin, docente, alumno).
-* ** Dashboard Admin**: CRUD de usuarios, horarios, laboratorios y reportes generales.
+* **Dashboard Admin**: CRUD de usuarios, horarios, laboratorios y reportes generales.
 * **Dashboard Docente**: historial del grupo, asistencias, reportes PDF.
 * **Dashboard Alumno**: código QR, horarios personales, historial.
 
