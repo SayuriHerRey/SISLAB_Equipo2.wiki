@@ -19,7 +19,7 @@ En desarrollo (proyecto académico)
 * [[Uso]]
 * [[Arquitectura / Diseño]]
 * [[API / Endpoints]]
-* [[Contribucion]]
+* [[Contribución]]
 * [[Pruebas]]
 * [[Historial / Changelog]]
 * [[Licencia]]
