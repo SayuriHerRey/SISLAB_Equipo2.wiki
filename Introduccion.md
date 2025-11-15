@@ -4,20 +4,20 @@
 El objetivo de SISLAB es centralizar y automatizar la gestión de laboratorios de cómputo, reemplazando procesos manuales que generan errores, duplicidad de horarios o mal uso de los recursos.
 
 ## Alcance
-### ✔ Cubre
-- Gestión de horarios y reservaciones.
-- Control de accesos mediante registro de asistencia.
-- Administración de usuarios (alumnos, docentes, administradores).
-- Reportes de uso y disponibilidad.
-- Visualización en tiempo real del estado de los laboratorios.
+### ✔ Incluye
+* Gestión de usuarios (Admin, Docente, Alumno)
+* Gestión de laboratorios y horarios
+* Registro de asistencias mediante código QR
+* Generación de reportes para docentes y administradores
+* Consulta de historial de asistencias
 
-### ✖ No cubre
-- Gestión de equipos de hardware o inventarios.
-- Control biométrico.
-- Integración con sistemas escolares externos (por ahora).
+### ✖ No incluye
+* Integración con sistemas externos de la universidad
+* Control físico de entrada a laboratorios
+* Gestión de equipos de cómputo
 
 ## Tecnologías usadas
-- **Frontend:** React (SPA)
-- **Backend:** Node.js con Express
-- **Base de datos:** Postgree
-- **Otros:** Axios, Cors, TailwindCSS
+* **Backend**: Node.js, Express, JSON Web Token, bcrypt.js
+* **Frontend**: React, React Router, qrcode.react
+*** Base de datos**: PostgreSQL
+* **Herramientas adicionales**: Axios, Multer, PDFKit
