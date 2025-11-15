@@ -1,23 +1,21 @@
-# Introducción
+**Objetivo del proyecto**
+SISLAB tiene como objetivo automatizar la gestión de horarios, asistencias y uso de los laboratorios de cómputo de la universidad, reduciendo errores administrativos y optimizando los recursos disponibles.
 
-## Objetivo del proyecto
-El objetivo de SISLAB es centralizar y automatizar la gestión de laboratorios de cómputo, reemplazando procesos manuales que generan errores, duplicidad de horarios o mal uso de los recursos.
-
-## Alcance
-### ✔ Incluye
-* Gestión de usuarios (Admin, Docente, Alumno)
-* Gestión de laboratorios y horarios
+**Alcance**
+**El sistema incluye:**
+* Gestión de usuarios (administrador, docente, alumno)
+* Asignación y consulta de horarios
 * Registro de asistencias mediante código QR
-* Generación de reportes para docentes y administradores
-* Consulta de historial de asistencias
+* Generación de reportes
+* Consulta de disponibilidad en tiempo real
 
-### ✖ No incluye
-* Integración con sistemas externos de la universidad
-* Control físico de entrada a laboratorios
-* Gestión de equipos de cómputo
+**El sistema no incluye:**
+* Integración con sistemas escolares externos
+* Control físico de acceso
+* Gestión de inventario de laboratorio
 
-## Tecnologías usadas
-* **Backend**: Node.js, Express, JSON Web Token, bcrypt.js
+**Tecnologías utilizadas**
+* **Backend**: Node.js, Express, JWT, bcrypt.js
 * **Frontend**: React, React Router, qrcode.react
 * **Base de datos**: PostgreSQL
 * **Herramientas adicionales**: Axios, Multer, PDFKit
