@@ -6,9 +6,9 @@
 * npm 
 
 ## Pasos de instalación
-** 1. Clonar el repositorio:**
-**git clone https://github.com/tu-repo/sislab.git**
-**cd sislab**
+**1. Clonar el repositorio:**
+* git clone https://github.com/tu-repo/sislab.git
+* cd sislab
 
 **2. Instalar dependencias:**
 npm install
