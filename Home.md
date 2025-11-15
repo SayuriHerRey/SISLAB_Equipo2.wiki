@@ -13,13 +13,13 @@ Busca optimizar el uso de recursos, disminuir conflictos administrativos y mejor
 ## Estado del proyecto
 En desarrollo (proyecto académico)
 
-##Enlaces rápidos
-Introducción
-Instalación
-Uso
-Arquitectura
-API
-Contribución
-Pruebas
-Changelog
-Licencia
+## Enlaces rápidos
+* Introducción
+* Instalación
+* Uso
+* Arquitectura
+* API
+* Contribución
+* Pruebas
+* Changelog
+* Licencia
