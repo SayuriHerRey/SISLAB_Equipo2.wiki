@@ -1,5 +1,13 @@
-Cómo ejecutar tests
+## Tipos de pruebas
+* Unitarias (funciones clave)
+* Integración (API ↔ BD)
+* End-to-end (flujo completo QR → asistencia → reporte)
 
-Tipos de pruebas: Unitarias, integraciones, end-to-end.
+## Ejecutar pruebas
+npm test
 
-Cobertura de tests: Herramientas usadas y métricas.
+## Cobertura
+Enfocada en módulos críticos:
+* Login
+* Registro de asistencia
+* Asignación de horarios
